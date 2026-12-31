@@ -37,18 +37,19 @@
     "prepublishOnly": "pnpm run build"
   },
   "peerDependencies": {
-    "solid-js": "^1.9.9"
+    "@solidjs/web": "^2.0.6",
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
-    "@solidjs/testing-library": "^0.8.10",
+    "@rolldown-plugin/solid": "^0.2.0",
+    "@solidjs/testing-library": "^1.0.0-rc.2",
+    "@solidjs/vite-plugin": "^3.0.1",
     "@types/node": "^26.6.5",
     "@vitest/browser-playwright": "^5.0.5",
     "bumpp": "^12.3.0",
-    "rolldown-plugin-solid": "^0.2.1",
     "tsdown": "^0.23.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.4",
-    "vite-plugin-solid": "^2.11.14",
+    "vite": "^8.4.5",
     "vitest": "^5.0.5"
   }
 }
