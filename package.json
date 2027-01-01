@@ -1,24 +1,23 @@
 {
+  "type": "module",
   "private": true,
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.11.2",
+      "version": "12.31.0",
       "onFail": "download"
     }
   },
   "scripts": {
     "lint": "eslint --cache",
-    "format": "prettier --write .",
+    "format": "oxfmt",
     "build": "pnpm -r build",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.7.0",
-    "@sxzz/prettier-config": "^2.3.3",
-    "eslint": "^10.12.0",
-    "prettier": "^3.9.10",
+    "@sxzz/eslint-config": "^9.1.0",
+    "eslint": "^10.17.0",
+    "oxfmt": "^0.85.0",
     "typescript": "^6.0.3"
-  },
-  "prettier": "@sxzz/prettier-config"
+  }
 }

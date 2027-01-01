@@ -11,7 +11,7 @@
 
 <main>
   <h1>Svelte Component Library</h1>
-  
+
   <div class="card">
     <h2>MyButton Component</h2>
     <MyButton label="Count" onclick={handleCountChange} />
@@ -20,7 +20,10 @@
 
   <div class="card">
     <h2>Custom Label</h2>
-    <MyButton label="tsdown" onclick={(count) => console.log('Clicked', count)} />
+    <MyButton
+      label="tsdown"
+      onclick={(count) => console.log('Clicked', count)}
+    />
   </div>
 </main>
 

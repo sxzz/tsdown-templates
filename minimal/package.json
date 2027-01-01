@@ -16,7 +16,7 @@
     "dev": "tsdown --watch"
   },
   "devDependencies": {
-    "tsdown": "^0.23.1",
+    "tsdown": "^0.23.13",
     "typescript": "^7.0.2"
   }
 }

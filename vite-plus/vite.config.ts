@@ -1,9 +1,9 @@
-import { defineConfig } from "vite-plus";
+import { defineConfig } from 'vite-plus'
 
 export default defineConfig({
   pack: {
     dts: {
-      generator: "tsrs",
+      generator: 'tsrs',
     },
     exports: true,
   },
@@ -13,5 +13,10 @@ export default defineConfig({
       typeCheck: true,
     },
   },
-  fmt: {},
-});
+  fmt: {
+    printWidth: 80,
+    semi: false,
+    singleQuote: true,
+    trailingComma: 'all',
+  },
+})

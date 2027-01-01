@@ -37,19 +37,19 @@
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
-    "@rolldown/plugin-babel": "^0.2.4",
-    "@tsconfig/strictest": "^2.0.8",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@rolldown/plugin-babel": "^0.3.2",
+    "@tsconfig/strictest": "^2.0.9",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "@vitest/browser-playwright": "^5.0.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/browser-playwright": "^5.1.2",
     "babel-plugin-react-compiler": "^1.0.0",
     "bumpp": "^12.3.0",
-    "tsdown": "^0.23.1",
+    "tsdown": "^0.23.13",
     "typescript": "^7.0.2",
-    "vite": "^8.3.4",
-    "vitest": "^5.0.5",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
     "vitest-browser-react": "^2.3.0"
   }
 }

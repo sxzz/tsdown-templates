@@ -13,9 +13,7 @@
   }
 </script>
 
-<button class="my-button" onclick={increment}>
-  {label}: {count}
-</button>
+<button class="my-button" onclick={increment}>{label}: {count}</button>
 
 <style>
   .my-button {
