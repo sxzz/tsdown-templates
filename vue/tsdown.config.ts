@@ -4,5 +4,5 @@ export default defineConfig({
   platform: 'neutral',
   exports: true,
   fromVite: true,
-  dts: { vue: true },
+  dts: { tsc: { vue: true } },
 })
