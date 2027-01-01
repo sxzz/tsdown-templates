@@ -1,4 +1,4 @@
-import solid from 'rolldown-plugin-solid'
+import solid from '@rolldown-plugin/solid'
 import { defineConfig } from 'tsdown'
 
 // export both js and jsx
