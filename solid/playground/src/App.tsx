@@ -1,6 +1,7 @@
 import { MyButton } from '../../src'
+import './style.css'
 
-export function App() {
+export default function App() {
   return (
     <>
       <MyButton type="primary" />

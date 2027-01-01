@@ -13,7 +13,7 @@ npm install
 - Run the playground:
 
 ```bash
-npm run playground
+npm run play
 ```
 
 - Run the unit tests:
